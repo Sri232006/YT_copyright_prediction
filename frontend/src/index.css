@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --color-youtube-red: #FF0000;
+  --color-youtube-dark: #0F0F0F;
+  --color-youtube-darkgray: #282828;
+  --color-youtube-lightgray: #AAAAAA;
+  --color-youtube-white: #FFFFFF;
+  --font-sans: 'Inter', 'Roboto', sans-serif;
+  --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-youtube-dark);
+    color: var(--color-youtube-white);
+    margin: 0;
+    padding: 0;
+  }
+}
+
+@utility glass-card {
+  background-color: rgba(40, 40, 40, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: var(--shadow-glass);
+  border-radius: 0.75rem;
+}
+
+@utility glass-header {
+  background-color: rgba(15, 15, 15, 0.8);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
